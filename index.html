@@ -478,31 +478,8 @@ footer{padding:30px 0 34px;text-align:center;font-size:13px}
 
 <main class="wrap">
 
-  <section class="panel" id="svcSec">
-    <div class="phead"><span class="step">١</span><h2 data-copy="servicesHeading">خدماتنا</h2></div>
-    <div class="svc-grid" id="svcList"></div>
-  </section>
-
-  <section class="panel" id="specsPanel">
-    <div class="phead"><span class="step">٢</span><h2 data-copy="specsHeading">مواصفات الكتاب</h2></div>
-
-    <div class="field" id="f-pages">
-      <label for="pages" data-copy="pagesLabel">عدد صفحات الكتاب</label>
-      <input id="pages" type="number" inputmode="numeric" min="1" max="20000" step="1" placeholder="اكتب عدد الصفحات" data-copy-placeholder="pagesPlaceholder">
-      <span class="err" data-copy="pagesErr">اكتب عدد الصفحات</span>
-    </div>
-
-    <div class="lbl2" data-copy="colorLabel">نوع الطباعة من الداخل</div>
-    <div class="seg seg-2" role="radiogroup" aria-label="نوع الطباعة من الداخل">
-      <label class="opt"><input type="radio" name="color" value="ألوان من الداخل" checked><span class="t" data-copy="color1">ألوان من الداخل</span></label>
-      <label class="opt"><input type="radio" name="color" value="أبيض وأسود من الداخل"><span class="t" data-copy="color2">أبيض وأسود من الداخل</span></label>
-    </div>
-
-    <p class="afterprice" data-copy="afterPrice">سنتواصل معك فورًا</p>
-  </section>
-
-  <section class="panel formwrap">
-    <div class="phead"><span class="step">٣</span><h2 data-copy="formHeading">بياناتك</h2></div>
+  <section class="panel" id="dataPanel">
+    <div class="phead"><span class="step">١</span><h2 data-copy="formHeading">بياناتك</h2></div>
     <p class="hint" data-copy="formNote">سيب بياناتك ونبعتلك عرض السعر مكتوب على الواتساب. من غير أي التزام.</p>
 
     <form id="leadForm" novalidate>
@@ -529,10 +506,33 @@ footer{padding:30px 0 34px;text-align:center;font-size:13px}
         </select>
         <span class="err" data-copy="emirateErr">اختار الإمارة</span>
       </div>
-
-      <button type="submit" class="btn" id="sendBtn" data-copy="submit">ابعت الطلب</button>
-      <p class="privacy" data-copy="privacy">بياناتك توصل للدار فقط، ولا تُنشر ولا تُشارك مع أي جهة.</p>
     </form>
+  </section>
+
+  <section class="panel" id="specsPanel">
+    <div class="phead"><span class="step">٢</span><h2 data-copy="specsHeading">مواصفات الكتاب</h2></div>
+
+    <div class="field" id="f-pages">
+      <label for="pages" data-copy="pagesLabel">عدد صفحات الكتاب</label>
+      <input id="pages" type="number" inputmode="numeric" min="1" max="20000" step="1" placeholder="اكتب عدد الصفحات" data-copy-placeholder="pagesPlaceholder">
+      <span class="err" data-copy="pagesErr">اكتب عدد الصفحات</span>
+    </div>
+
+    <div class="lbl2" data-copy="colorLabel">نوع الطباعة من الداخل</div>
+    <div class="seg seg-2" role="radiogroup" aria-label="نوع الطباعة من الداخل">
+      <label class="opt"><input type="radio" name="color" value="ألوان من الداخل" checked><span class="t" data-copy="color1">ألوان من الداخل</span></label>
+      <label class="opt"><input type="radio" name="color" value="أبيض وأسود من الداخل"><span class="t" data-copy="color2">أبيض وأسود من الداخل</span></label>
+    </div>
+
+    <p class="afterprice" data-copy="afterPrice">سنتواصل معك فورًا</p>
+  </section>
+
+  <section class="panel formwrap" id="svcSec">
+    <div class="phead"><span class="step">٣</span><h2 data-copy="servicesHeading">خدماتنا</h2></div>
+    <div class="svc-grid" id="svcList"></div>
+
+    <button type="submit" form="leadForm" class="btn" id="sendBtn" data-copy="submit">ابعت الطلب</button>
+    <p class="privacy" data-copy="privacy">بياناتك توصل للدار فقط، ولا تُنشر ولا تُشارك مع أي جهة.</p>
 
     <div class="done" id="done" hidden aria-live="polite"></div>
     <noscript><p class="hint warn">الصفحة تحتاج تشغيل الجافاسكريبت في المتصفح.</p></noscript>
