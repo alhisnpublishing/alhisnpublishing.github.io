@@ -472,14 +472,32 @@ footer{padding:30px 0 34px;text-align:center;font-size:13px}
 <header class="hero"><div class="wrap">
       <div class="logo"><img src="assets/hisn-logo.png" alt="الحصن للنشر والتوزيع"></div>
   <h1 id="h1">طباعة ونشر كتابك مع <em>الحصن للنشر والتوزيع بالإمارات</em></h1>
-  <p class="lede" data-copy="lede">اختار الخدمات اللي محتاجها واكتب عدد صفحات كتابك. من التنسيق والتدقيق والغلاف لحد الطباعة والنشر.</p>
+  <p class="lede" data-copy="lede">اكتب عدد صفحات كتابك ونوع الطباعة، وسيب بياناتك، واختار الخدمات اللي محتاجها. من التنسيق والتدقيق والغلاف لحد الطباعة والنشر.</p>
   <div class="rule"></div>
 </div></header>
 
 <main class="wrap">
 
+  <section class="panel" id="specsPanel">
+    <div class="phead"><span class="step">١</span><h2 data-copy="specsHeading">مواصفات الكتاب</h2></div>
+
+    <div class="field" id="f-pages">
+      <label for="pages" data-copy="pagesLabel">عدد صفحات الكتاب</label>
+      <input id="pages" type="number" inputmode="numeric" min="1" max="20000" step="1" placeholder="اكتب عدد الصفحات" data-copy-placeholder="pagesPlaceholder">
+      <span class="err" data-copy="pagesErr">اكتب عدد الصفحات</span>
+    </div>
+
+    <div class="lbl2" data-copy="colorLabel">نوع الطباعة من الداخل</div>
+    <div class="seg seg-2" role="radiogroup" aria-label="نوع الطباعة من الداخل">
+      <label class="opt"><input type="radio" name="color" value="ألوان من الداخل" checked><span class="t" data-copy="color1">ألوان من الداخل</span></label>
+      <label class="opt"><input type="radio" name="color" value="أبيض وأسود من الداخل"><span class="t" data-copy="color2">أبيض وأسود من الداخل</span></label>
+    </div>
+
+    <p class="afterprice" data-copy="afterPrice">سنتواصل معك فورًا</p>
+  </section>
+
   <section class="panel" id="dataPanel">
-    <div class="phead"><span class="step">١</span><h2 data-copy="formHeading">بياناتك</h2></div>
+    <div class="phead"><span class="step">٢</span><h2 data-copy="formHeading">بياناتك</h2></div>
     <p class="hint" data-copy="formNote">سيب بياناتك ونبعتلك عرض السعر مكتوب على الواتساب. من غير أي التزام.</p>
 
     <form id="leadForm" novalidate>
@@ -507,24 +525,6 @@ footer{padding:30px 0 34px;text-align:center;font-size:13px}
         <span class="err" data-copy="emirateErr">اختار الإمارة</span>
       </div>
     </form>
-  </section>
-
-  <section class="panel" id="specsPanel">
-    <div class="phead"><span class="step">٢</span><h2 data-copy="specsHeading">مواصفات الكتاب</h2></div>
-
-    <div class="field" id="f-pages">
-      <label for="pages" data-copy="pagesLabel">عدد صفحات الكتاب</label>
-      <input id="pages" type="number" inputmode="numeric" min="1" max="20000" step="1" placeholder="اكتب عدد الصفحات" data-copy-placeholder="pagesPlaceholder">
-      <span class="err" data-copy="pagesErr">اكتب عدد الصفحات</span>
-    </div>
-
-    <div class="lbl2" data-copy="colorLabel">نوع الطباعة من الداخل</div>
-    <div class="seg seg-2" role="radiogroup" aria-label="نوع الطباعة من الداخل">
-      <label class="opt"><input type="radio" name="color" value="ألوان من الداخل" checked><span class="t" data-copy="color1">ألوان من الداخل</span></label>
-      <label class="opt"><input type="radio" name="color" value="أبيض وأسود من الداخل"><span class="t" data-copy="color2">أبيض وأسود من الداخل</span></label>
-    </div>
-
-    <p class="afterprice" data-copy="afterPrice">سنتواصل معك فورًا</p>
   </section>
 
   <section class="panel formwrap" id="svcSec">
@@ -557,7 +557,7 @@ const COPY = {
   titleEm: "الحصن للنشر والتوزيع بالإمارات",
 
   /* ---------- نصوص الصفحة (كلها بالفصحى) ---------- */
-  lede: "اختر الخدمات التي تحتاجها واكتب عدد صفحات كتابك ونوع الطباعة، واترك بياناتك",
+  lede: "اكتب عدد صفحات كتابك ونوع الطباعة، وسيب بياناتك، واختار الخدمات التي تحتاجها",
 
   servicesHeading: "خدماتنا",
   servicesList: [
